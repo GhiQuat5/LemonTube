@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LemonTube (beta)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Caution Banner -->
+  <div id="caution-banner" class="caution-banner">
+    ⚠️ <strong>Caution:</strong> Uninstall the official YouTube app or YouTube AdFree (<code>youtube.leanback.v4</code>), install the LG homebrew, then reinstall YouTube.
+  </div>
+
+  <!-- Main Container -->
+  <main id="app-container">
+    <div id="ui-clock" class="ui-clock hidden">00:00:00</div>
+    <div id="main-content">
+      <h1 id="yt-logo">LemonTube</h1>
+      <div id="player-container">
+        <div class="video-player">
+          <div id="player-clock" class="player-clock hidden">00:00</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- LemonTube Menu Overlay -->
+  <div id="lemontube-menu" class="menu-overlay hidden">
+    <div class="menu-header">
+      <h2>LemonTube Settings</h2>
+      <span class="version">v0.0.1-beta | com3-tech</span>
+    </div>
+    <div id="menu-items" class="menu-items">
+      <!-- Generated via main.js -->
+    </div>
+    <div class="menu-footer">
+      Press <span class="key-badge green">GREEN</span> to Open/Close
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
