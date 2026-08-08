@@ -1,0 +1,120 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  overflow: hidden;
+  width: 100vw;
+  height: 100vh;
+}
+
+.caution-banner {
+  background-color: #d9534f;
+  color: #ffffff;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+#app-container {
+  padding: 30px;
+  position: relative;
+  height: calc(100vh - 40px);
+}
+
+.ui-clock {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.video-player {
+  width: 100%;
+  height: 500px;
+  background-color: #000000;
+  position: relative;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.player-clock {
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  font-size: 1.2rem;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* Settings Menu Overlay */
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 480px;
+  height: 100vh;
+  background-color: rgba(20, 20, 20, 0.95);
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.5);
+  padding: 30px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-header h2 {
+  color: #fff200;
+  margin-bottom: 5px;
+}
+
+.menu-header .version {
+  font-size: 0.85rem;
+  color: #888888;
+}
+
+.menu-items {
+  margin-top: 20px;
+  flex-grow: 1;
+  overflow-y: auto;
+}
+
+.menu-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+  margin-bottom: 8px;
+  background: #222222;
+  border-radius: 6px;
+  font-size: 0.95rem;
+}
+
+.menu-item.selected {
+  outline: 3px solid #fff200;
+  background: #333333;
+}
+
+.menu-footer {
+  margin-top: 15px;
+  font-size: 0.9rem;
+  color: #aaaaaa;
+}
+
+.key-badge.green {
+  background-color: #2e7d32;
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-weight: bold;
+}
