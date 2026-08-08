@@ -1,0 +1,13 @@
+{
+  "id": "youtube.com3-tech.v4",
+  "version": "0.0.1-beta",
+  "type": "web",
+  "main": "index.html",
+  "title": "LemonTube (beta)",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "vendor": "com3-tech",
+  "requiredPermissions": [
+    "network"
+  ]
+}
