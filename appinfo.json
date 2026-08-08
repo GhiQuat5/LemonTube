@@ -1,6 +1,6 @@
 {
   "id": "youtube.com3-tech.v4",
-  "version": "0.0.1-beta",
+  "version": "0.0.1",
   "type": "web",
   "main": "index.html",
   "title": "LemonTube (beta)",
